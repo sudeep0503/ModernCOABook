@@ -1,0 +1,17 @@
+Hi XYZ,
+
+I recently came across your post about your paper, *“Could This Be Any More Wrong?”*, and found the idea really interesting and unique. It's particularly exciting to see this kind of research coming out of Barclays AI Lab. I was actually quite curious to learn that Barclays has its own AI Lab!
+
+A little about myself: I joined Barclays in July 2026 as a graduate and am currently part of the Risk COO team. I completed my M.Tech in Artificial Intelligence from DTU, where I had the opportunity to work extensively on research in Computer Vision.
+
+During my master's, I published a research paper in an SCI-indexed journal (JVCR) in 2025, in my final year. The work was in the Computer Vision domain, where we proposed a novel architecture based on Quaternion Numbers that outperformed existing state-of-the-art methods. I also proposed a Depthwise Quaternion Convolution layer, supported by its mathematical formulation and experimental validation.
+
+**Paper DOI:** https://doi.org/10.1016/j.jvcir.2025.104478
+
+I'm quite passionate about research, so learning about Barclays AI Lab naturally sparked my curiosity. I would love to understand more about the kind of research the team is currently working on and the broader research direction of the lab.
+
+If possible, I'd be happy to connect over a quick call or even meet in person in Noida, whenever convenient for you. I'd also be interested in exploring whether there might be any opportunities to contribute to ongoing research in some capacity.
+
+Although my primary research background has been in Computer Vision, I've recently started exploring Vision-Language Models (VLMs), which I feel could be particularly relevant to financial applications. If you have any suggestions on specific VLM subdomains or research problems worth exploring from a Barclays use-case perspective, I'd genuinely appreciate your guidance.
+
+Thanks for your time, Victor. Looking forward to connecting!
